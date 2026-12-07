@@ -1,2 +1,1 @@
-# SOSC-3-PROJECT
-A static website discussing Heteronormativity. 
+# SOSC 3 CREATIVE PROJECT
