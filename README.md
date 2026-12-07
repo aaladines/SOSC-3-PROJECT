@@ -33,3 +33,7 @@ sosc3-guide/
 * **Data/UI Separation:** All quiz questions, glossary terms, and links live in `js/data/`, so updating content never requires editing HTML.
 * **Component Mounting:** `main.js` checks which container IDs exist on the current page and runs the corresponding `mount*()` function from `js/components/`.
 * **Client-Side Persistence:** Textareas with `data-note` automatically save and restore drafts using `localStorage`.     
+
+
+## WEBSITE LINK
+- https://aaladines.github.io/SOSC-3-PROJECT/
